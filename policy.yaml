@@ -1,0 +1,6 @@
+policies:
+  - name: Required Tags
+    resource_type: EC2
+    required_tags:
+      - Owner
+      - Environment
