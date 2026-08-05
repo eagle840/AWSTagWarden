@@ -22,6 +22,18 @@ AWSTagWarden follows a "local-first" dashboard pattern:
 ### Prerequisites
 - Python 3.10+
 - AWS Credentials configured locally (e.g., `~/.aws/credentials` or `AWS_*` environment variables).
+- For local Ministack testing, set the AWS endpoint and credentials to point at Ministack.
+
+Example:
+```bash
+export AWS_ACCESS_KEY_ID=ministack
+export AWS_SECRET_ACCESS_KEY=ministack
+export AWS_REGION=us-east-1
+export AWS_ENDPOINT_URL=http://localhost:4566
+```
+
+
+
 
 ### Setup
 1. Clone the repository.
